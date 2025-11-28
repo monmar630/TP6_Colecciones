@@ -1,0 +1,48 @@
+# Archivos de la build y salida
+############################
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.gz
+*.exe
+*.dll
+
+# Directorios de build (Maven, Gradle, IDEs)
+##########################################
+/bin/
+/target/
+/build/
+/out/
+/temp/
+
+# Archivos de Log y temporales
+############################
+*.log
+*.tmp
+*.bak
+*.swp
+*.orig
+
+# Archivos de IDE (IntelliJ IDEA)
+################################
+.idea/
+*.iml
+*.iws
+
+# Archivos de IDE (Eclipse)
+#########################
+.classpath
+.project
+.settings/
+
+# Archivos de IDE (NetBeans)
+###########################
+/nbproject/private/
+
+# Archivos del Sistema Operativo
+##############################
+.DS_Store
+Thumbs.db
